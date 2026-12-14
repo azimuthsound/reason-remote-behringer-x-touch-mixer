@@ -6,4 +6,8 @@ The maps are completely new and are arranged in a way that made more sense to me
 
 Jaexx: https://www.jaexx.com/blog/reason-custom-behringer-x-touch-remote-map-layout/
 
-ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?p=682024
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7533505
+
+## Licence
+
+MIT for my own work (the remote map, the guide and my changes to the codec), see `LICENSE`. The original codec parts by Jaexx (and Propellerhead's Mackie Control codec they build on) remain under their authors' terms.
