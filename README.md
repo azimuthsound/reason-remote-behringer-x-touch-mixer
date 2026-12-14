@@ -8,8 +8,6 @@ Jaexx: https://www.jaexx.com/blog/reason-custom-behringer-x-touch-remote-map-lay
 
 ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7533505
 
-Earlier discussion: https://forum.reasontalk.com/viewtopic.php?p=682024
-
 ## Licence
 
 MIT for my own work (the remote map, the guide and my changes to the codec), see `LICENSE`. The original codec parts by Jaexx (and Propellerhead's Mackie Control codec they build on) remain under their authors' terms.
