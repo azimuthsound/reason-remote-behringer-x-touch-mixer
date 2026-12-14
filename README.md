@@ -6,7 +6,9 @@ The maps are completely new and are arranged in a way that made more sense to me
 
 Jaexx: https://www.jaexx.com/blog/reason-custom-behringer-x-touch-remote-map-layout/
 
-ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?p=682024
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7533505
+
+Earlier discussion: https://forum.reasontalk.com/viewtopic.php?p=682024
 
 ## Licence
 
